@@ -1,7 +1,7 @@
 const trip = {
   "title": "2027 春节西葡旅行",
-  "version": "V2 · 马德里新版 · 2026.11.14",
-  "updated": "2026-11-14",
+  "version": "V2 · 里斯本路线更新 · 2026.12.05",
+  "updated": "2026-12-05",
   "source": "Schengen_Visa_Travel_Itinerary_2027_EN_CN_Revised.xlsx",
   "hotels": {
     "lis": {
@@ -254,40 +254,160 @@ const trip = {
       "date": "02/10",
       "weekday": "周三",
       "city": "里斯本 → 塞维利亚",
-      "title": "贝伦区游览 → 晚班机赴塞维利亚",
-      "summary": "退房后游览贝伦区，回酒店取行李，再前往机场。",
+      "title": "里斯本经典一日游 → 晚班机赴塞维利亚",
+      "summary": "贝伦区 → 市场午餐 → 市中心经典地标 → 圣若热城堡（时间紧可跳过）→ 太阳门与圣卢西亚观景台 → 阿尔法玛。取消比卡和粉红街，自由大道只短停打卡；以下市内时段均为建议。",
       "hotel": "sev",
       "stops": [
         {
-          "name": "热罗尼莫斯修道院",
-          "local": "Mosteiro dos Jerónimos",
-          "query": "Mosteiro dos Jerónimos Lisboa",
-          "time": "",
-          "detail": "",
+          "name": "酒店退房、寄存行李",
+          "local": "My Story Hotel Tejo",
+          "time": "建议 08:00–08:15",
+          "detail": "提前整理行李并确认酒店可寄存。",
+          "query": "My Story Hotel Tejo Rua dos Condes de Monsanto 2 Lisboa",
+          "status": ""
+        },
+        {
+          "name": "打车前往贝伦塔",
+          "local": "Torre de Belém",
+          "time": "建议 08:15–08:45",
+          "detail": "车程预估约 30 分钟，随交通情况调整。",
+          "query": "Torre de Belém",
           "status": ""
         },
         {
           "name": "贝伦塔",
           "local": "Torre de Belém",
-          "query": "Torre de Belém Lisboa",
-          "time": "",
-          "detail": "外观参观。",
+          "time": "建议 08:45–09:05",
+          "detail": "只看外观和河岸；如现场仍有 LISBOA 字母装置，可顺路拍照。",
+          "query": "Torre de Belém",
           "status": ""
         },
         {
-          "name": "我的故事特茹酒店",
+          "name": "发现者纪念碑",
+          "local": "Padrão dos Descobrimentos",
+          "time": "建议 09:05–09:35",
+          "detail": "沿河步行约 15–20 分钟，外观拍照，不登顶。",
+          "query": "Padrão dos Descobrimentos",
+          "status": ""
+        },
+        {
+          "name": "热罗尼莫斯修道院",
+          "local": "Mosteiro dos Jerónimos",
+          "time": "建议 09:35–11:00",
+          "detail": "参观回廊并预留入场排队时间，经安全通道穿过道路。相邻教堂如需另排长队则跳过；购票时按官网实际可选时段调整。",
+          "query": "Mosteiro dos Jerónimos",
+          "status": ""
+        },
+        {
+          "name": "贝伦蛋挞店",
+          "local": "Pastéis de Belém",
+          "time": "建议 11:00–11:30",
+          "detail": "蛋挞、咖啡与休息；排队长可外带。",
+          "query": "Pastéis de Belém",
+          "status": ""
+        },
+        {
+          "name": "打车至里贝拉市场",
+          "local": "Mercado da Ribeira / Time Out Market Lisboa",
+          "time": "建议 11:30–12:00",
+          "detail": "从贝伦区直接到市场，不去比卡与粉红街。",
+          "query": "Time Out Market Lisboa Avenida 24 de Julho",
+          "status": ""
+        },
+        {
+          "name": "市场午餐、休息",
+          "local": "Mercado da Ribeira / Time Out Market Lisboa",
+          "time": "建议 12:00–13:00",
+          "detail": "按现场营业档口选择午餐，留足用餐和休息时间。",
+          "query": "Time Out Market Lisboa Avenida 24 de Julho",
+          "status": ""
+        },
+        {
+          "name": "商业广场、奥古斯塔街凯旋门",
+          "local": "Praça do Comércio / Arco da Rua Augusta",
+          "time": "建议 13:00–13:45",
+          "detail": "步行前往，河岸与广场拍照；凯旋门只看外观，不登顶。",
+          "query": "Praça do Comércio Lisboa",
+          "status": ""
+        },
+        {
+          "name": "奥古斯塔街、圣胡斯塔升降机外观",
+          "local": "Rua Augusta / Elevador de Santa Justa",
+          "time": "建议 13:45–14:15",
+          "detail": "步行街散步、升降机外观；不排队乘坐、不专程绕上层平台。运行与周边通行状态临行复核。",
+          "query": "Elevador de Santa Justa Lisboa",
+          "status": ""
+        },
+        {
+          "name": "罗西欧广场、光复广场、自由大道南端",
+          "local": "Praça Dom Pedro IV / Praça dos Restauradores / Avenida da Liberdade",
+          "time": "建议 14:15–14:50",
+          "detail": "一路向北步行；自由大道南端只短暂停留打卡，不逛完整条大道。",
+          "query": "Praça dos Restauradores Lisboa",
+          "status": ""
+        },
+        {
+          "name": "打车至圣若热城堡附近",
+          "local": "Castelo de São Jorge",
+          "time": "建议 14:50–15:20",
+          "detail": "老城部分道路限行，下车后可能仍需步行一段坡路。若跳过城堡，改为直接打车到太阳门观景台。",
+          "query": "Castelo de São Jorge",
+          "status": ""
+        },
+        {
+          "name": "圣若热城堡",
+          "local": "Castelo de São Jorge",
+          "time": "建议 15:20–16:35",
+          "detail": "保留入内参观，重点看全景、庭院和部分城墙。如果时间紧张、排队较长或体力不足，就不去了，直接前往太阳门和圣卢西亚观景台；不压缩取行李与机场接驳时间。",
+          "query": "Castelo de São Jorge Lisboa",
+          "status": "时间紧张可跳过"
+        },
+        {
+          "name": "太阳门观景台",
+          "local": "Miradouro das Portas do Sol",
+          "time": "建议 16:35–16:55",
+          "detail": "从城堡下坡步行到达，拍阿尔法玛红屋顶与河景；若跳过城堡，可提前到此。",
+          "query": "Miradouro das Portas do Sol",
+          "status": ""
+        },
+        {
+          "name": "圣卢西亚观景台",
+          "local": "Miradouro de Santa Luzia",
+          "time": "建议 16:55–17:15",
+          "detail": "与太阳门相邻，步行串联，拍瓷砖、花架与河景。",
+          "query": "Miradouro de Santa Luzia",
+          "status": ""
+        },
+        {
+          "name": "阿尔法玛街巷、里斯本主教座堂",
+          "local": "Alfama / Sé de Lisboa",
+          "time": "建议 17:15–17:45",
+          "detail": "沿坡下行至主教座堂看外观，电车经过时顺路拍照，不专门等车。",
+          "query": "Sé de Lisboa",
+          "status": ""
+        },
+        {
+          "name": "返回酒店附近、简单用餐",
           "local": "My Story Hotel Tejo",
+          "time": "建议 17:45–18:15",
+          "detail": "步行返回或按体力打车，简单用餐或购买外带；此段也作当天机动余量。",
           "query": "My Story Hotel Tejo Rua dos Condes de Monsanto 2 Lisboa",
-          "time": "",
-          "detail": "返回取寄存行李；退房与寄存安排以酒店确认为准。",
+          "status": ""
+        },
+        {
+          "name": "酒店取行李、出发去机场",
+          "local": "My Story Hotel Tejo",
+          "time": "建议 18:15–18:45；最迟 18:45 出发",
+          "detail": "领取寄存行李、整理后乘出租车前往机场。",
+          "query": "My Story Hotel Tejo Rua dos Condes de Monsanto 2 Lisboa",
           "status": ""
         },
         {
           "name": "里斯本机场 T1",
           "local": "Aeroporto Humberto Delgado — Terminal 1",
+          "time": "建议 19:15–19:30 抵达；21:45 起飞",
+          "detail": "预留托运行李、安检及候机时间，航站楼以航司最新通知为准。",
           "query": "Lisbon Airport Terminal 1",
-          "time": "21:45 起飞",
-          "detail": "",
           "status": ""
         },
         {
@@ -317,18 +437,21 @@ const trip = {
         {
           "kind": "local",
           "title": "市内及机场接驳",
-          "text": "里斯本市内：出租车、地铁及步行；取行李后出租车到机场；塞维利亚机场到酒店乘出租车。",
+          "text": "出租车：酒店→贝伦塔、贝伦区→里贝拉市场、市中心→城堡附近（若跳过城堡则直接到太阳门）、取行李后→里斯本机场；区内步行。最迟18:45从酒店出发，建议19:15–19:30抵达机场。塞维利亚机场→酒店乘出租车。",
           "status": ""
         }
       ],
-      "note": "航班时间为两地当地时间。今天从里斯本酒店退房，入住塞维利亚酒店。",
+      "note": "所有时刻均为当地时间；市内时段与车程为建议，并非已预约。比卡、粉红街不去，自由大道南端短停。圣若热城堡保留，但时间紧就不去了，直接去太阳门与圣卢西亚观景台。修道院排队拖延时先缩短市中心打卡，必要时跳过城堡；最迟 18:45 从酒店出发去机场，不为补景点拖晚。今天退房并寄存行李，晚上入住塞维利亚酒店。",
       "todos": [
+        "修道院门票：待购／待确认，以官网实际可选时段调整。",
+        "圣若热城堡门票：待购／待确认；时间紧张可跳过，购票前评估当日安排。",
+        "酒店退房寄存行李：提前确认。",
         "贝克尔酒店深夜／次日凌晨入住与保留房间：待酒店确认。"
       ],
       "tag": "当晚酒店已订",
-      "transport": "葡萄牙航空 TP1106：里斯本 T1（LIS）21:45 → 塞维利亚（SVQ）23:45；市内及机场接驳：里斯本市内：出租车、地铁及步行；取行李后出租车到机场；塞维利亚机场到酒店乘出租车。",
+      "transport": "葡萄牙航空 TP1106：里斯本 T1（LIS）21:45 → 塞维利亚（SVQ）23:45；市内及机场接驳：出租车：酒店→贝伦塔、贝伦区→里贝拉市场、市中心→城堡附近（若跳过城堡则直接到太阳门）、取行李后→里斯本机场；区内步行。最迟18:45从酒店出发，建议19:15–19:30抵达机场。塞维利亚机场→酒店乘出租车。",
       "stay": "贝克尔酒店｜Hotel Bécquer（已预订）｜Calle Reyes Católicos 4, 41001 Seville, Spain",
-      "status": "贝克尔酒店深夜／次日凌晨入住与保留房间：待酒店确认。"
+      "status": "修道院门票：待购／待确认，以官网实际可选时段调整。；圣若热城堡门票：待购／待确认；时间紧张可跳过，购票前评估当日安排。；酒店退房寄存行李：提前确认。；贝克尔酒店深夜／次日凌晨入住与保留房间：待酒店确认。"
     },
     {
       "date": "02/11",
