@@ -1,7 +1,7 @@
 const trip = {
   "title": "2027 春节西葡旅行",
-  "version": "V2 · 里斯本路线更新 · 2026.12.05",
-  "updated": "2026-12-05",
+  "version": "V2 · 波尔图火车候选更新 · 2026.12.12",
+  "updated": "2026-12-12",
   "source": "Schengen_Visa_Travel_Itinerary_2027_EN_CN_Revised.xlsx",
   "hotels": {
     "lis": {
@@ -117,19 +117,21 @@ const trip = {
       "weekday": "周一",
       "city": "波尔图",
       "title": "里斯本往返波尔图｜Lisboa ⇄ Porto",
-      "summary": "当天往返：保留原网站七景点路线，当晚仍返回里斯本酒店。",
+      "summary": "当天往返，保留原七景点路线，当晚回里斯本。往返火车为候选，尚未预订。",
       "hotel": "lis",
       "stops": [
         {
-          "name": "里斯本东方站",
-          "local": "Lisboa Oriente",
-          "time": "早间出发",
-          "query": "Lisboa Oriente"
+          "name": "里斯本圣阿波洛尼亚站",
+          "local": "Lisboa Santa Apolónia",
+          "time": "去程候选：07:00（首选）或 08:00",
+          "query": "Lisboa Santa Apolónia"
         },
         {
           "name": "波尔图坎帕尼扬站",
           "local": "Porto Campanhã",
-          "query": "Porto Campanhã"
+          "query": "Porto Campanhã",
+          "time": "候选抵达：09:59 或 11:05",
+          "detail": "抵达后 1 小时内，可凭 CP 长途票免费乘 CP 市郊火车前往圣本托站（不含地铁）。"
         },
         {
           "name": "圣本托火车站",
@@ -139,7 +141,7 @@ const trip = {
         {
           "name": "莱罗书店",
           "local": "Livraria Lello",
-          "detail": "需关注预约及排队",
+          "detail": "先定往返车次，再预约书店时段。",
           "query": "Livraria Lello Porto"
         },
         {
@@ -172,27 +174,43 @@ const trip = {
           "query": "Jardim do Morro Porto"
         },
         {
-          "name": "波尔图返程 → 里斯本",
-          "local": "Porto → Lisboa",
-          "time": "晚间"
+          "name": "坎帕尼扬站返程",
+          "local": "Porto Campanhã → Lisboa Santa Apolónia",
+          "time": "返程候选：18:31 → 21:30",
+          "query": "Porto Campanhã",
+          "detail": "建议 18:05 前到坎帕尼扬站；长途发车前 1 小时内，圣本托至坎帕尼扬的 CP 市郊接驳免另购票。"
         }
       ],
       "transports": [
         {
           "kind": "intercity",
-          "title": "里斯本 ⇄ 波尔图",
-          "text": "保留原网站往返安排。往返票据及最终班次未包含在本次行程单中，待补充；旧版 AP31／AP36 为参考，不作为已订信息。",
-          "status": "待确认"
+          "title": "去程首选 · AP 121",
+          "text": "07:00 圣阿波洛尼亚站 → 09:59 坎帕尼扬站。单人二等座曾显示 €12.50（特价可改签、不可退款）。",
+          "status": "待订"
+        },
+        {
+          "kind": "intercity",
+          "title": "去程备选 · AP 141",
+          "text": "08:00 圣阿波洛尼亚站 → 11:05 坎帕尼扬站。单人二等座曾显示 €35.70。",
+          "status": "待订"
+        },
+        {
+          "kind": "intercity",
+          "title": "回程候选 · AP 130",
+          "text": "18:31 坎帕尼扬站 → 21:30 圣阿波洛尼亚站。单人二等座曾显示 €35.70。",
+          "status": "待订"
         }
       ],
-      "note": "七景点版增加书店、教士塔、莫罗花园。返程前预留车站接驳时间；若到达晚或排队长，优先舍弃书店内部/登塔。",
+      "note": "车次时间为葡萄牙当地时间。票价为 12 月 12 日 CP 官网查询参考，非锁价：首选往返两段合计 €48.20/人，备选 €71.40/人，按实际人数复查余票及结算价。若到达晚或排队长，优先舍弃书店内部或登塔。",
       "todos": [
-        "波尔图往返票据及最终班次：待补充确认。"
+        "和同伴确认去程偏好；两段均未预订。",
+        "先按实际人数核对往返余票和价格，再定莱罗书店时段。"
       ],
       "tag": "当晚酒店已订",
-      "transport": "里斯本 ⇄ 波尔图：保留原网站往返安排。往返票据及最终班次未包含在本次行程单中，待补充；旧版 AP31／AP36 为参考，不作为已订信息。",
+      "transport": "候选、未预订：去程 AP 121 07:00–09:59 或 AP 141 08:00–11:05；回程 AP 130 18:31–21:30。里斯本两端均为圣阿波洛尼亚站。",
       "stay": "我的故事特茹酒店｜My Story Hotel Tejo（已预订）｜Rua dos Condes de Monsanto 2, Santa Maria Maior, 1100-159 Lisbon, Portugal",
-      "status": "波尔图往返票据及最终班次：待补充确认。"
+      "status": "待确认往返班次及购票。",
+      "bookingUrl": "https://www.cp.pt/en/resultado-pesquisa?passageiros=1&selectedClass=2&startDate=2027-02-08&endDate=2027-02-08&departureStation=94-30007&arrivalStation=94-2006"
     },
     {
       "date": "02/09",
