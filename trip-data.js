@@ -1,7 +1,7 @@
 const trip = {
   "title": "2027 春节西葡旅行",
-  "version": "V2 · 波尔图火车候选更新 · 2026.12.12",
-  "updated": "2026-12-12",
+  "version": "V2 · 波尔图往返已出票 · 2026.12.14",
+  "updated": "2026-12-14",
   "source": "Schengen_Visa_Travel_Itinerary_2027_EN_CN_Revised.xlsx",
   "hotels": {
     "lis": {
@@ -117,100 +117,118 @@ const trip = {
       "weekday": "周一",
       "city": "波尔图",
       "title": "里斯本往返波尔图｜Lisboa ⇄ Porto",
-      "summary": "当天往返，保留原七景点路线，当晚回里斯本。往返火车为候选，尚未预订。",
+      "summary": "08:00 去、18:31 回，往返均已出票。11:05 抵达后，把书店、老城和河岸串成一条路线；不为赶日落压缩返程缓冲。",
       "hotel": "lis",
       "stops": [
         {
           "name": "里斯本圣阿波洛尼亚站",
           "local": "Lisboa Santa Apolónia",
-          "time": "去程候选：07:00（首选）或 08:00",
-          "query": "Lisboa Santa Apolónia"
+          "time": "建议 07:35 到站 · 08:00 发车",
+          "query": "Lisboa Santa Apolónia",
+          "detail": "AP 141，直达波尔图。",
+          "status": "已订"
         },
         {
           "name": "波尔图坎帕尼扬站",
           "local": "Porto Campanhã",
+          "time": "11:05 抵达",
           "query": "Porto Campanhã",
-          "time": "候选抵达：09:59 或 11:05",
-          "detail": "抵达后 1 小时内，可凭 CP 长途票免费乘 CP 市郊火车前往圣本托站（不含地铁）。"
+          "detail": "抵达后 1 小时内凭 CP 长途票换乘 CP 市郊火车到 São Bento（不含地铁）；按当天班次，等车久就打车进城。"
         },
         {
           "name": "圣本托火车站",
           "local": "Estação de São Bento",
-          "query": "Estação de São Bento Porto"
-        },
-        {
-          "name": "莱罗书店",
-          "local": "Livraria Lello",
-          "detail": "先定往返车次，再预约书店时段。",
-          "query": "Livraria Lello Porto"
+          "time": "约 11:35–12:00",
+          "query": "Estação de São Bento Porto",
+          "detail": "进站大厅看瓷砖壁画，再步行往教士塔方向。"
         },
         {
           "name": "教士塔",
           "local": "Torre dos Clérigos",
-          "detail": "登塔可选，体力不足可只看外观",
-          "query": "Torre dos Clérigos Porto"
+          "time": "约 12:00–12:20",
+          "query": "Torre dos Clérigos Porto",
+          "detail": "这日默认只看外观，不排队登塔。"
+        },
+        {
+          "name": "莱罗书店",
+          "local": "Livraria Lello",
+          "time": "建议预约 12:30–13:00 之间的入场时段",
+          "query": "Livraria Lello Porto",
+          "detail": "尚未购票；按实际时段调午餐。没约到或不想排队，就只看外观，直接午餐。"
+        },
+        {
+          "name": "书店周边午餐",
+          "local": "Carmelitas / Clérigos",
+          "time": "约 13:15–14:15",
+          "query": "Rua das Carmelitas Porto",
+          "detail": "在书店附近吃午饭，不折返河岸找餐厅。"
         },
         {
           "name": "波尔图主教座堂",
           "local": "Sé do Porto",
-          "detail": "外观与广场优先",
-          "query": "Sé do Porto"
+          "time": "约 14:30–15:00",
+          "query": "Sé do Porto",
+          "detail": "广场和外观优先；接着走大桥上层，不先下到里贝拉。"
         },
         {
-          "name": "里贝拉老城",
-          "local": "Ribeira",
-          "detail": "午餐与河岸漫步",
-          "query": "Ribeira Porto"
-        },
-        {
-          "name": "路易一世大桥",
-          "local": "Ponte de Dom Luís I",
-          "query": "Ponte de Dom Luís I Porto"
+          "name": "路易一世大桥上层",
+          "local": "Ponte de Dom Luís I · Tabuleiro superior",
+          "time": "约 15:00–15:25",
+          "query": "Ponte Luís I Tabuleiro Superior Porto",
+          "detail": "从主教座堂一侧过桥，直接到莫罗花园，避开从河岸再往上爬。注意有地铁通过。"
         },
         {
           "name": "莫罗花园",
           "local": "Jardim do Morro",
-          "detail": "可选塞拉山观景点；返程前留足时间",
-          "query": "Jardim do Morro Porto"
+          "time": "约 15:25–15:50",
+          "query": "Jardim do Morro Vila Nova de Gaia",
+          "detail": "看波尔图老城全景，不等日落。坡道湿滑或体力不足，可少走一段，打车回车站。"
+        },
+        {
+          "name": "加亚河岸及大桥下层",
+          "local": "Cais de Gaia · Tabuleiro inferior",
+          "time": "约 15:50–16:30",
+          "query": "Cais de Gaia Vila Nova de Gaia",
+          "detail": "从花园下到加亚河岸，经大桥下层走回波尔图；全段有坡和台阶。"
+        },
+        {
+          "name": "里贝拉老城",
+          "local": "Ribeira",
+          "time": "约 16:30–17:05",
+          "query": "Praça da Ribeira Porto",
+          "detail": "河岸散步、拍照或喝杯咖啡。17:05 左右离开，预留回站时间。"
         },
         {
           "name": "坎帕尼扬站返程",
           "local": "Porto Campanhã → Lisboa Santa Apolónia",
-          "time": "返程候选：18:31 → 21:30",
+          "time": "目标 18:00 前到站 · 18:31 → 21:30",
           "query": "Porto Campanhã",
-          "detail": "建议 18:05 前到坎帕尼扬站；长途发车前 1 小时内，圣本托至坎帕尼扬的 CP 市郊接驳免另购票。"
+          "detail": "有合适班次可从 São Bento 换乘 CP 市郊火车，长途发车前 1 小时内凭长途票免费；不合适就从河岸直接打车。",
+          "status": "已订"
         }
       ],
       "transports": [
         {
           "kind": "intercity",
-          "title": "去程首选 · AP 121",
-          "text": "07:00 圣阿波洛尼亚站 → 09:59 坎帕尼扬站。单人二等座曾显示 €12.50（特价可改签、不可退款）。",
-          "status": "待订"
+          "title": "已出票去程 · AP 141",
+          "text": "08:00 圣阿波洛尼亚站 → 11:05 坎帕尼扬站，直达 3 小时 05 分；两张二等座 €71.40。",
+          "status": "已订"
         },
         {
           "kind": "intercity",
-          "title": "去程备选 · AP 141",
-          "text": "08:00 圣阿波洛尼亚站 → 11:05 坎帕尼扬站。单人二等座曾显示 €35.70。",
-          "status": "待订"
-        },
-        {
-          "kind": "intercity",
-          "title": "回程候选 · AP 130",
-          "text": "18:31 坎帕尼扬站 → 21:30 圣阿波洛尼亚站。单人二等座曾显示 €35.70。",
-          "status": "待订"
+          "title": "已出票回程 · AP 130",
+          "text": "18:31 坎帕尼扬站 → 21:30 圣阿波洛尼亚站，直达 2 小时 59 分；两张二等座 €71.40。",
+          "status": "已订"
         }
       ],
-      "note": "车次时间为葡萄牙当地时间。票价为 12 月 12 日 CP 官网查询参考，非锁价：首选往返两段合计 €48.20/人，备选 €71.40/人，按实际人数复查余票及结算价。若到达晚或排队长，优先舍弃书店内部或登塔。",
+      "note": "葡萄牙当地时间；两人往返火车合计 €142.80。正常走上层桥去、下层桥回。若时间落后或下雨，优先保留圣本托、主教座堂和里贝拉，删掉加亚河岸绕行或登塔；17:05 左右开始回站，18:00 前到坎帕尼扬。",
       "todos": [
-        "和同伴确认去程偏好；两段均未预订。",
-        "先按实际人数核对往返余票和价格，再定莱罗书店时段。"
+        "要进莱罗书店的话，预约约 12:30–13:00 的入场时段；未预约可只看外观。"
       ],
       "tag": "当晚酒店已订",
-      "transport": "候选、未预订：去程 AP 121 07:00–09:59 或 AP 141 08:00–11:05；回程 AP 130 18:31–21:30。里斯本两端均为圣阿波洛尼亚站。",
+      "transport": "往返均已出票：AP 141 08:00–11:05；AP 130 18:31–21:30。里斯本两端均为圣阿波洛尼亚站。",
       "stay": "我的故事特茹酒店｜My Story Hotel Tejo（已预订）｜Rua dos Condes de Monsanto 2, Santa Maria Maior, 1100-159 Lisbon, Portugal",
-      "status": "待确认往返班次及购票。",
-      "bookingUrl": "https://www.cp.pt/en/resultado-pesquisa?passageiros=1&selectedClass=2&startDate=2027-02-08&endDate=2027-02-08&departureStation=94-30007&arrivalStation=94-2006"
+      "status": "往返火车均已出票（两位，二等座）。"
     },
     {
       "date": "02/09",
