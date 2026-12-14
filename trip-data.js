@@ -152,14 +152,14 @@ const trip = {
         {
           "name": "莱罗书店",
           "local": "Livraria Lello",
-          "time": "建议预约 12:30–13:00 之间的入场时段",
+          "time": "约 12:20–12:35",
           "query": "Livraria Lello Porto",
-          "detail": "尚未购票；按实际时段调午餐。没约到或不想排队，就只看外观，直接午餐。"
+          "detail": "只看外观、拍照，不入内、不预约；拍完就在附近午餐。"
         },
         {
           "name": "书店周边午餐",
           "local": "Carmelitas / Clérigos",
-          "time": "约 13:15–14:15",
+          "time": "约 12:40–14:15",
           "query": "Rua das Carmelitas Porto",
           "detail": "在书店附近吃午饭，不折返河岸找餐厅。"
         },
@@ -222,9 +222,7 @@ const trip = {
         }
       ],
       "note": "葡萄牙当地时间；两人往返火车合计 €142.80。正常走上层桥去、下层桥回。若时间落后或下雨，优先保留圣本托、主教座堂和里贝拉，删掉加亚河岸绕行或登塔；17:05 左右开始回站，18:00 前到坎帕尼扬。",
-      "todos": [
-        "要进莱罗书店的话，预约约 12:30–13:00 的入场时段；未预约可只看外观。"
-      ],
+      "todos": [],
       "tag": "当晚酒店已订",
       "transport": "往返均已出票：AP 141 08:00–11:05；AP 130 18:31–21:30。里斯本两端均为圣阿波洛尼亚站。",
       "stay": "我的故事特茹酒店｜My Story Hotel Tejo（已预订）｜Rua dos Condes de Monsanto 2, Santa Maria Maior, 1100-159 Lisbon, Portugal",
