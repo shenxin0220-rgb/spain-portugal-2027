@@ -845,14 +845,14 @@ const trip = {
       "weekday": "周一",
       "city": "马德里·公园线",
       "title": "马德里公园艺术线 → 机场酒店｜Madrid",
-      "summary": "丽池公园 → 阿尔卡拉门 → 普拉多博物馆 → 取行李 → 机场酒店。约 17:00 到店，尽早休息。以下为建议时段。",
+      "summary": "丽池公园 → 阿尔卡拉门 → 午餐、休息 → 普拉多博物馆免费时段 → 取行李 → 机场酒店。约 20:30–21:00 到店；以下为建议时段。",
       "hotel": "air",
       "stops": [
         {
           "name": "早餐、退房、寄存行李",
           "local": "Hotel Catalonia El Retiro",
           "time": "建议 08:30–09:30",
-          "detail": "从市区酒店退房，先寄存行李。",
+          "detail": "从市区酒店退房，先寄存行李。 寄存时确认晚上约 20:00 取行李是否方便。",
           "status": "",
           "query": "Hotel Catalonia El Retiro Avenida de la Ciudad de Barcelona 113 Madrid"
         },
@@ -881,33 +881,41 @@ const trip = {
           "query": "Puerta de Alcalá Madrid"
         },
         {
+          "name": "午餐、休息",
+          "local": "马德里市中心｜Madrid",
+          "time": "11:30–17:30 间灵活安排",
+          "detail": "保留原上午路线，吃完午饭休息，不加新景点。",
+          "status": "",
+          "query": ""
+        },
+        {
           "name": "前往普拉多博物馆",
           "local": "Museo Nacional del Prado",
-          "time": "建议 11:30–12:00",
-          "detail": "预留入口安检与预约检票时间。",
+          "time": "建议 17:30 到馆",
+          "detail": "预留现场领取免费票、排队和安检时间。",
           "status": "",
           "query": "Museo Nacional del Prado Madrid"
         },
         {
           "name": "普拉多博物馆",
           "local": "Museo Nacional del Prado",
-          "time": "建议 12:00–14:30",
-          "detail": "馆内参观约 2–2.5 小时，建议提前买票。",
-          "status": "",
+          "time": "18:00–20:00（馆藏免费时段）",
+          "detail": "建议重点参观至约 19:30，按现场余量入场；最迟入馆 19:30。不提前买 12:00 的付费票。",
+          "status": "免费时段",
           "query": "Museo Nacional del Prado Madrid"
         },
         {
-          "name": "午餐、返回市区酒店取行李",
+          "name": "返回市区酒店取行李",
           "local": "Hotel Catalonia El Retiro",
-          "time": "建议 14:30–15:30",
-          "detail": "领取寄存行李后前往机场区域。",
+          "time": "参观后，约 20:00",
+          "detail": "取回早上寄存的行李，再乘出租车去已订的机场酒店。",
           "status": "",
           "query": "Hotel Catalonia El Retiro Avenida de la Ciudad de Barcelona 113 Madrid"
         },
         {
           "name": "阿克索尔费里亚酒店",
           "local": "Axor Feria Hotel",
-          "time": "建议 15:30–17:00 前往并入住",
+          "time": "预计 20:30–21:00 到店",
           "detail": "从市中心乘出租车前往；机场酒店已预订。",
           "status": "",
           "query": "Axor Feria Hotel Calle de Campezo 4 Madrid"
@@ -915,7 +923,7 @@ const trip = {
         {
           "name": "晚餐、整理行李、早点休息",
           "local": "Axor Feria Hotel",
-          "time": "17:00 以后",
+          "time": "入住后",
           "detail": "向酒店确认次日凌晨机场接送时刻、上车点、预约方式与航站楼。",
           "status": "",
           "query": ""
@@ -935,15 +943,14 @@ const trip = {
           "status": "待确认"
         }
       ],
-      "note": "这天不再安排第二次日落或 Riu 夜景；Riu 已移至 2 月 13 日。约 17:00 抵达机场酒店后早点休息，为次日 06:15 返程航班准备。",
+      "note": "这天不再安排第二次日落或 Riu 夜景；Riu 已移至 2 月 13 日。普拉多免票入场视当晚现场情况；参观完直接取行李、去机场酒店，次日 06:15 返程航班不变。",
       "todos": [
-        "普拉多博物馆门票：建议提前预约 12:00 入场，尚未提供已购票信息。",
         "机场酒店凌晨接送：确认具体发车时刻、上车点、预约要求与出发航站楼。"
       ],
       "tag": "当晚酒店已订",
       "transport": "市内交通与更换酒店：市内出租车、地铁及步行；市中心 → Axor Feria Hotel 建议乘出租车。；次日凌晨机场接送：订单含机场接送；具体凌晨班次、上车点和出发航站楼仍需向酒店预约核对，必要时改乘出租车。",
       "stay": "阿克索尔费里亚酒店｜Axor Feria Hotel（已预订）｜Calle de Campezo 4, 28022 Madrid, Spain",
-      "status": "普拉多博物馆门票：建议提前预约 12:00 入场，尚未提供已购票信息。；机场酒店凌晨接送：确认具体发车时刻、上车点、预约要求与出发航站楼。"
+      "status": "机场酒店凌晨接送：确认具体发车时刻、上车点、预约要求与出发航站楼。"
     },
     {
       "date": "02/16",
